@@ -1,0 +1,80 @@
+files sha256
+5f0baec6326a5918833063e5a34917d8d7ec730cd8f283fe4c4f1c63bd8a08c8  Madium.rar
+a2f3a9aa590b857fa25d7967b86f80a708a26a609741f03ce313aa7540901e4e  Madium.exe
+a61a03cbed3fdedb7c4b39242d16aebc0ff80a47900146e72320964c12da4606  9ff14997.exe
+ea518f28c29ceb7b7e410971ec4d801c29e661fa7f424810aa5852b5643056e5  app.asar
+a792628935aa11d46cc240cc8762bd586e156fb1f1b84563189a9b4cae49daa5  flu.morvay
+a629bb6e595bec9631de0493f7cdfd32df63a190dfb29d6520dc96bb9784d8a8  app.zip
+2f4b5628289abef516f21be65167e256d5f3e1bd0361300cf43d70f0cb3915c6  d0.dat
+eff72bf4a8cec8fe68976ba1bd02535b8a1854f4903b0d2b65061fb298b50eb2  d1.dat
+9e3bc6013536cf140cd0c5150d6b689a3682074e86b1b860e29ec4e96be0aa18  d3.dat
+00b76fd8175ecc390424934f950cbb9f6aad8705a80e74abb5ad8439abb7ef47  d4.dat
+df3e2606da1e77b5a0bed171d13dcada33afe6b00fb1dec00ef49494fdb00031  morvay.flu
+
+network
+api.weloveuhaze.lol
+weloveuhaze.lol
+85.121.183.211
+https://api.weloveuhaze.lol/v1/diag
+https://api.weloveuhaze.lol/v1/report
+https://i.imgur.com/zeZOdu4.png
+ns1.dyna-ns.net
+ns2.dyna-ns.net
+
+ethereum
+0xfA0c09C0BB596666529554C84E1858997bD3eAAd  manifest contract
+0x275425594eb1a9a38a5e95fe58ad842274895377  contract owner
+0x6d4ce63c  selector the agent calls
+https://ethereum-rpc.publicnode.com
+https://eth.drpc.org
+https://gateway.tenderly.co/public/mainnet
+https://rpc.mevblocker.io
+
+keys and tokens
+GC3ZUIflY9Cz3W0VZiwCP8u960DaGcbY  build token
+7e6768ce531c60335593bd4ceee7157efc61f55c3c240f88b30ef2ee43a6de42  dropper diag x25519 key
+ccd4c5dd5f6986ba8c554ba7cbdd35dcc16fbbc8d3938b8c6312e353bbb5504e  manifest ed25519 signer
+e2e1e5347a5fa26808a078f235c6c11dd2e0d5388c27a3d5a8bbe1f52823e0af  manifest aes seed
+75d9fdc5fc77200cf98d33e16ad3498be20c276e9b4b4e20acfae0bc23cb9840  request hmac secret
+aa50fdf03d6121ec56c8fb74f13e4acc92c49593def38ea914b62d170512f57cb2d5c7306cb1e0ec0e6afdec400f380feb2612d25935ceab29d7bcf508b233a8  vault key k0.dat
+
+headers
+x-build-token
+x-haze-meta
+x-haze-tg
+x-nonce
+x-sig
+x-timestamp
+x-token-id
+
+host
+%LOCALAPPDATA%\ofdih-<12 hex>\illl1l100o0i01.jar
+%LOCALAPPDATA%\ofdih-<12 hex>\ofdih\jdk\bin\zkiva.exe
+%LOCALAPPDATA%\ofdih-<12 hex>\jna-native\jnidispatch.dll
+%LOCALAPPDATA%\<dir>\agent.lock
+%LOCALAPPDATA%\<dir>\.wuh-state
+%LOCALAPPDATA%\updater
+%TEMP%\hs_err_pid<pid>.log
+%TEMP%\haze_report.zip
+%TEMP%\haze_pending_*.zip
+HKCU\Software\Microsoft\Windows\CurrentVersion\Run  WindowsUpdate
+HKCU\Software\Microsoft\Windows\CurrentVersion\RunOnce  WindowsHealth
+schtasks MicrosoftWindowsUpdateHealth
+schtasks MicrosoftWindowsUpdateWatch
+Startup\WindowsUpdate.vbs
+Global\AbeDec_<id>
+sp.cfg sp.in sp.out sp.log sp.idx abe_ref.bin next to a browser profile
+_abe_ir_<hex>.dll
+sp_<hex>.dll
+discord_desktop_core index.js rewritten
+Exodus app.asar src/app/main/index.js rewritten
+mod id haze in fabric.mod.json or META-INF/mods.toml inside .minecraft\mods
+
+command lines
+zkiva.exe -Dapp.noexit=true -Dapp.keepalive=true --enable-native-access=ALL-UNNAMED -jar illl1l100o0i01.jar
+javaw.exe -Dscreen.off=1 -Dapp.home=<dir> -Dapp.deps=<jar> -jar <jar>
+<browser>.exe --headless=new --user-data-dir=<copy> --window-position=-32000,-32000 --window-size=1,1 --disable-features=msStartupBoost,RendererCodeIntegrity
+
+distribution
+discord.gg/madium
+discord server 1424754126109147261
