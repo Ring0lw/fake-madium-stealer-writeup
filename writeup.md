@@ -579,6 +579,28 @@ def openManifest(blob):
 
 requests to the gateway are signed with hmac sha 256 and carry `x-build-token` `x-nonce` `x-timestamp` and `x-sig`
 
+### they moved on 21 december
+
+dynadot put `weloveuhaze.lol` on `clientHold` at 08:50 UTC so the hardcoded fallback is dead
+
+the gofile link the bot posted is gone too
+
+going by its until field a new manifest was signed at 11:16 UTC and the same script opens it
+
+```text
+[+] signature ok
+[*] endpoint https://api.santosiken.lol
+[*] endpoint https://santosiken.lol
+[*] version 2
+[*] until 2027-12-21
+```
+
+- same signer and same aes seed as version 1
+- both names resolve to `85.121.183.211` so its the same alexhost box with a new name on it
+- `santosiken.lol` was registered at dynadot on 18 december which is two days before the drop so the spare was ready
+- those keys are baked into every agent so they cant change them without losing every victim they have
+- so `manifestDecode.py` will keep telling anyone who asks the contract where they went
+
 ## the vault and the native dlls
 
 the jar has ten files under `assets/haze/data` and a 64 byte file hiding in the json library package
@@ -824,6 +846,8 @@ a792628935aa11d46cc240cc8762bd586e156fb1f1b84563189a9b4cae49daa5  flu.morvay
 
 api.weloveuhaze.lol
 weloveuhaze.lol
+api.santosiken.lol
+santosiken.lol
 85.121.183.211
 0xfA0c09C0BB596666529554C84E1858997bD3eAAd
 0x275425594eb1a9a38a5e95fe58ad842274895377

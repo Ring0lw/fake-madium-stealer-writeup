@@ -14,6 +14,8 @@ df3e2606da1e77b5a0bed171d13dcada33afe6b00fb1dec00ef49494fdb00031  morvay.flu
 network
 api.weloveuhaze.lol
 weloveuhaze.lol
+api.santosiken.lol
+santosiken.lol
 85.121.183.211
 https://api.weloveuhaze.lol/v1/diag
 https://api.weloveuhaze.lol/v1/report
@@ -77,4 +79,5 @@ javaw.exe -Dscreen.off=1 -Dapp.home=<dir> -Dapp.deps=<jar> -jar <jar>
 
 distribution
 discord.gg/madium
+https://gofile.io/d/RytWv8VQ
 discord server 1424754126109147261
